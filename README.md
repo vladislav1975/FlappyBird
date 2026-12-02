@@ -10,6 +10,12 @@ Built with **ESP-IDF** and **LovyanGFX**, featuring custom pixel-art graphics on
   <img src="images/flappy_bird.jpeg" alt="Flappy Bird running on ESP32" width="600">
 </p>
 
+### Gameplay Video
+
+https://github.com/user-attachments/assets/0882ee1b-3854-4f69-a4a9-82d0c26caf90
+
+[Watch in Full HD on YouTube](https://youtu.be/kLJ0nbKsZMo)
+
 ## Hardware
 
 - ESP32 development board (ESP-WROOM-32)
