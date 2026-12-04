@@ -433,7 +433,7 @@ void game_loop_task(void *pvParameters) {
       canvas.clear(TFT_BLACK);
       canvas.setFont(&fonts::Font0);
       canvas.setTextColor(TFT_YELLOW);
-      canvas.drawString("FLAPPY CUBE", 45, 40);
+      canvas.drawString("FLAPPY BIRD", 45, 40);
       canvas.setTextColor(TFT_WHITE);
       canvas.drawString("Press Button to Start", 20, 70);
 
